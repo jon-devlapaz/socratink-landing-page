@@ -56,7 +56,7 @@ export const inkArtwork = {
   ],
 } as const;
 
-export const supportEmail = "support@socratink.ai";
+export const supportEmail = "socratink.ai@gmail.com";
 
 export const contact = {
   title: "Contact Socratink",

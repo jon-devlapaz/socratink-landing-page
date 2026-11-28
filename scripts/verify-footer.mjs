@@ -9,7 +9,7 @@ const entry = new URL(process.env.ENTRY_URL || origin);
 assert.equal(entry.origin, origin, "The preview share link must open INK_URL");
 const out = path.resolve(process.env.INK_ARTIFACTS || "artifacts/footer");
 const accessibility = "/contact#accessibility";
-const email = "mailto:support@socratink.ai";
+const email = "mailto:socratink.ai@gmail.com";
 const footerLinks = [
   ["Privacy", "/privacy"], ["Terms", "/terms"],
   ["Accessibility", accessibility], ["Email support", email],
