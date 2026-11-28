@@ -56,11 +56,24 @@ export const inkArtwork = {
   ],
 } as const;
 
+export const supportEmail = "support@socratink.ai";
+
+export const contact = {
+  title: "Contact Socratink",
+  description: "Get help with Socratink or report an accessibility problem.",
+  introduction: "For help with the site or the tutor, email us at",
+  accessibilityTitle: "Report an accessibility problem",
+  accessibilityBody: "Tell us which page you were on, what you tried to do, and what happened.",
+  accessibilityAction: "Email about accessibility",
+  accessibilitySubject: "Accessibility problem",
+} as const;
+
 export const footer = {
-  legal: [
+  links: [
     { label: "Privacy", href: "/privacy" },
     { label: "Terms", href: "/terms" },
-    { label: "Contact", href: "mailto:support@socratink.ai" },
+    { label: "Accessibility", href: "/contact#accessibility" },
+    { label: "Email support", href: `mailto:${supportEmail}` },
   ],
   legalNote: "All rights reserved.",
 } as const;

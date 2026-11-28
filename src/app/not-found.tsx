@@ -2,7 +2,8 @@ import Link from "next/link";
 import { AppearanceToggle } from "@/components/theme/AppearanceToggle";
 import { Wordmark } from "@/components/ui/Wordmark";
 import { inkDropPath } from "@/components/site/ink-drop";
-import { notFound, site, footer } from "@/lib/content";
+import { Footer } from "@/components/site/Footer";
+import { notFound } from "@/lib/content";
 
 export default function NotFound() {
   return (
@@ -60,15 +61,7 @@ export default function NotFound() {
         </div>
       </main>
 
-      <footer className="border-t border-rule py-6 px-4">
-        <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 text-xs text-tx-2">
-          <p>© {site.name} {site.year}. {footer.legalNote}</p>
-          <div className="flex gap-4">
-            <Link href="/privacy" className="hover:text-tx transition-colors">Privacy</Link>
-            <Link href="/terms" className="hover:text-tx transition-colors">Terms</Link>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

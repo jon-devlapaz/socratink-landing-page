@@ -6,6 +6,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/accessibility",
+        destination: "/contact#accessibility",
+        permanent: false,
+      },
+      {
         source: "/login",
         destination: "https://app.socratink.ai/login",
         permanent: false,
