@@ -13,7 +13,7 @@ export function Footer() {
         </div>
         <nav aria-label="Footer">
           <ul className={styles.footerLinks}>
-            {footer.legal.map((link) => (
+            {footer.links.map((link) => (
               <li key={link.href}>
                 {link.href.startsWith("/") ? (
                   <Link href={link.href}>{link.label}</Link>

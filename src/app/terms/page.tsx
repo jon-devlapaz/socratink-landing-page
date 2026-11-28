@@ -1,6 +1,7 @@
 import Link from "next/link";
+import { Footer } from "@/components/site/Footer";
 import { Wordmark } from "@/components/ui/Wordmark";
-import { site } from "@/lib/content";
+import { site, supportEmail } from "@/lib/content";
 
 export const metadata = {
   title: `Terms of Service • ${site.name}`,
@@ -80,19 +81,17 @@ export default function TermsPage() {
             <p>
               For legal questions or assistance, contact us at{" "}
               <a
-                href="mailto:support@socratink.ai"
+                href={`mailto:${supportEmail}`}
                 className="text-accent underline underline-offset-4 hover:text-tx transition-colors font-mono text-sm"
               >
-                support@socratink.ai
+                {supportEmail}
               </a>.
             </p>
           </section>
         </article>
       </main>
 
-      <footer className="border-t border-tx/10 py-8 text-center text-xs text-tx-3">
-        <p>© {site.name} {site.year}. All rights reserved.</p>
-      </footer>
+      <Footer />
     </div>
   );
 }

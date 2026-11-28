@@ -10,6 +10,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "check": "tsc --noEmit && eslint && next build",
+    "test:footer": "node scripts/verify-footer.mjs",
     "test:hero-se": "node scripts/verify-iphone-se-hero.mjs",
     "test:scroll-return": "node scripts/verify-scroll-return.mjs",
     "test:ink": "node scripts/verify-ink-artwork.mjs",
