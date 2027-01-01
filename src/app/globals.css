@@ -787,11 +787,13 @@ textarea:disabled { cursor: not-allowed; }
   line-height: 1.5;
   color: var(--tx-2);
 }
+/* Ruled paper: a hairline under every line of the learner's words, however many lines they take. */
 .hero-card-words {
   font-size: 1rem;
   line-height: 1.875rem;
   color: var(--tx);
-  border-bottom: 1px solid var(--edge);
+  background-image: linear-gradient(to bottom, transparent calc(1.875rem - 1px), var(--edge) calc(1.875rem - 1px));
+  background-size: 100% 1.875rem;
 }
 /* The tutor's pencil line: "I read this", not "this is right". */
 .hero-card-pencil {
