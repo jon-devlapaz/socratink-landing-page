@@ -27,12 +27,12 @@ export default async function OpengraphImage() {
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", gap: 56, padding: "0 72px", background: paper, color: ink }}>
-        <div style={{ display: "flex", flexDirection: "column", width: 470, gap: 28 }}>
+        <div style={{ display: "flex", flexDirection: "column", width: 480, gap: 28 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 28 }}>
             <div style={{ width: 14, height: 14, borderRadius: 7, background: ink }} />
             {site.name}
           </div>
-          <div style={{ display: "flex", flexDirection: "column", fontFamily: "Newsreader", fontSize: 72, lineHeight: 1.08, letterSpacing: -1.5 }}>
+          <div style={{ display: "flex", flexDirection: "column", fontFamily: "Newsreader", fontSize: 64, lineHeight: 1.08, letterSpacing: -1.5 }}>
             <span>{hero.title.lead}</span>
             <span style={{ fontStyle: "italic" }}>{`${hero.title.stress}${hero.title.end}`}</span>
           </div>
