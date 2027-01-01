@@ -1,8 +1,8 @@
-const headline = "Make the thinking\nyour own.";
+const headline = { lead: "Understand what", stress: "you’re building", end: "." } as const;
 
 export const site = {
   name: "Socratink",
-  tagline: headline.replace("\n", " "),
+  tagline: `${headline.lead} ${headline.stress}${headline.end}`,
   description:
     "Talk through a hard idea with an AI tutor. See what you can explain on your own.",
   features: [
@@ -22,9 +22,28 @@ export const site = {
 
 export const hero = {
   title: headline,
-  primary: { label: "Start learning", href: site.appUrl },
+  body: "Bring the question your project raised. Explain it in your own words, get pushed where it’s thin, and keep the card.",
+  primary: { label: "Start with your question", href: site.appUrl },
   secondary: { label: "See how it works", href: "#how-it-works" },
   subline: "No account needed to start.",
+} as const;
+
+/* An example card in the hero, as a learner's card looks in the app. Illustration only: nothing on it is a control. */
+export const heroCard = {
+  caption: "An example card: a builder's question, their answer in their own words, and what the tutor asked next.",
+  project: "Your orders app",
+  number: "Card 01",
+  topic: "Indexes",
+  state: "Draft",
+  question: "My list of orders loads slower every week. Why would the same query get slower as the table grows?",
+  answerLabel: "In your words · With help",
+  answer: {
+    before: "It has to look at every row, so more rows means ",
+    noticed: "more to read before it finds mine",
+    after: ".",
+  },
+  noteLabel: "To think about",
+  note: "A phone book is sorted by name. What would you have to keep sorted so the database can skip straight to one row?",
 } as const;
 
 export const mapChapter = {

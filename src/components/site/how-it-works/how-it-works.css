@@ -3,7 +3,8 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   gap: clamp(3rem, 8vw, 8rem);
-  padding-block: clamp(3.5rem, 10vh, 7rem);
+  /* The sheet around each chapter already pads it; a second full pad left a screen of empty paper. */
+  padding-block: clamp(1rem, 3vh, 2rem);
   color: var(--tx);
   scroll-margin-top: 64px;
 }
