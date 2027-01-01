@@ -35,20 +35,11 @@ export const metadata: Metadata = {
     url: site.url,
     siteName: site.name,
     type: "website",
-    images: [
-      {
-        url: "/brand/living-ink-poster.png",
-        width: 1120,
-        height: 1120,
-        alt: "Socratink living ink orb",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: pageTitle,
     description: site.description,
-    images: ["/brand/living-ink-poster.png"],
   },
 };
 
