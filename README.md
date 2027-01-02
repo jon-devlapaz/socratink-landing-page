@@ -6,7 +6,7 @@ The public site for [Socratink](https://socratink.ai). The product app is [app.s
 
 - Next.js 16 (App Router, Turbopack, React 19)
 - Tailwind CSS v4 plus tokens in `src/app/globals.css`
-- Three.js living-ink renderer for the hero and chapter marks
+- Three.js living-ink renderer for the chapter marks
 
 ## Quick start
 
@@ -21,7 +21,7 @@ pnpm check        # typecheck, lint, production build
 `src/app/page.tsx` is the visitor path:
 
 1. **Nav** — wordmark and appearance toggle
-2. **Hero** — invitation, CTAs, living ink
+2. **Hero** — invitation, CTAs, an example card
 3. **Folio** — map, speak, keep
 4. **Colophon** — start-learning close and legal links
 
