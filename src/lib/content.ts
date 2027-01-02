@@ -4,7 +4,7 @@ export const site = {
   name: "Socratink",
   tagline: `${headline.lead} ${headline.stress}${headline.end}`,
   description:
-    "Talk through a hard idea with an AI tutor. See what you can explain on your own.",
+    "Bring the question your project raised. Explain it in your own words, get pushed where it’s thin, and keep the card.",
   features: [
     "A skill map that shows what you can do with help and on your own",
     "Questions about your reasoning, with hints and direct answers on request",
@@ -22,7 +22,7 @@ export const site = {
 
 export const hero = {
   title: headline,
-  body: "Bring the question your project raised. Explain it in your own words, get pushed where it’s thin, and keep the card.",
+  body: site.description,
   primary: { label: "Start with your question", href: site.appUrl },
   secondary: { label: "See how it works", href: "#how-it-works" },
   subline: "No account needed to start.",

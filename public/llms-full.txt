@@ -1,8 +1,8 @@
 # Socratink
 
-> Make the thinking your own.
+> Understand what you’re building.
 
-Talk through a hard idea with an AI tutor. See what you can explain on your own.
+Bring the question your project raised. Explain it in your own words, get pushed where it’s thin, and keep the card.
 
 ## Work through an idea
 
