@@ -33,5 +33,4 @@ Copy is in [`src/lib/content.ts`](src/lib/content.ts). Privacy and terms are sep
 | :--- | :--- |
 | `pnpm run typecheck` | TypeScript |
 | `pnpm run lint` | ESLint |
-| `pnpm run test:hero-se` | iPhone SE hero clearance (needs the dev server) |
 | `pnpm run check` | typecheck, lint, production build |
