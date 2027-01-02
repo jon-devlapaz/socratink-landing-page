@@ -347,17 +347,6 @@ main {
   }
 }
 
-/*
-  The ink sphere (WebGL, ported from the app). The canvas is transparent.
-  Do not use filter: drop-shadow on this square container — it composites a
-  visible rectangular halo against cream paper (#fffcf0). Depth is sold by the
-  the ink finish itself.
-*/
-.sphere {
-  position: relative;
-  flex: none;
-  --orb-visual-radius: 29.55%;
-}
 /* Wordmark asset is ink on transparent — reads natively on cream paper. */
 .wordmark-img {
   transform-origin: left center;
@@ -981,28 +970,6 @@ textarea:disabled { cursor: not-allowed; }
   }
 }
 html:has(:focus-visible) { scroll-behavior: auto; }
-.ink-poster, .ink-render { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ink-poster {
-  --hero-poster-light: url('/brand/living-ink-light-1120.webp');
-  --hero-poster-dark: url('/brand/living-ink-dark-1120.webp');
-  background: var(--hero-poster-light) center / contain no-repeat;
-}
-:root[data-theme="dark"] .ink-poster { background-image: var(--hero-poster-dark); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .ink-poster { background-image: var(--hero-poster-dark); }
-}
-@media (max-width: 767px) {
-  .ink-poster {
-    --hero-poster-light: url('/brand/living-ink-light-512.webp');
-    --hero-poster-dark: url('/brand/living-ink-dark-512.webp');
-  }
-}
-@media (max-width: 767px) and (min-resolution: 2.01dppx) {
-  .ink-poster {
-    --hero-poster-light: url('/brand/living-ink-light-768.webp');
-    --hero-poster-dark: url('/brand/living-ink-dark-768.webp');
-  }
-}
 
 /* ==========================================================================
    Cinematic Scroll Storytelling (Lenis + GSAP Kinetic Typography & Stacking)

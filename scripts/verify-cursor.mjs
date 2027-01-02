@@ -51,7 +51,7 @@ try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, colorScheme: theme });
     await page.goto(url);
     await page.waitForSelector("[data-ink-cursor]", { state: "attached" });
-    for (const selector of ["h1", ".hero-actions a", "header button", ".hero-subject > button"]) {
+    for (const selector of ["h1", ".hero-actions a", "header button"]) {
       await verifyDot(page, selector);
     }
     await page.mouse.move(500, 400);

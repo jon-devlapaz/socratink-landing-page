@@ -9,7 +9,7 @@ import { chapterRange, scrollChapter, settledScroll, drawWithScroll } from "./li
 const url = process.env.INK_URL || "http://localhost:3001";
 const out = path.resolve(process.env.INK_ARTIFACTS || path.join(os.tmpdir(), "socratink-ink-recordings"));
 const theme = process.env.INK_THEME || "light";
-const studies = (process.env.INK_STUDIES || "map,speak,teacher,hero").split(",");
+const studies = (process.env.INK_STUDIES || "map,speak,teacher").split(",");
 const tracks = { map: "how", speak: "speak", teacher: "keep" };
 assertInputs();
 await fs.mkdir(out, { recursive: true });
@@ -22,7 +22,7 @@ const browser = await chromium.launch({
 
 function assertInputs() {
   if (!["light", "dark"].includes(theme)) throw new Error("INK_THEME must be light or dark");
-  if (studies.some((study) => !["map", "speak", "teacher", "hero"].includes(study))) throw new Error("Unknown INK_STUDIES entry");
+  if (studies.some((study) => !["map", "speak", "teacher"].includes(study))) throw new Error("Unknown INK_STUDIES entry");
 }
 
 try {
@@ -42,7 +42,7 @@ try {
     });
     await page.addInitScript(({ theme, study }) => {
       localStorage.setItem("socratink-theme", theme);
-      const selector = study === "hero" ? ".ink-render canvas" : `[data-study="${study}"] canvas`;
+      const selector = `[data-study="${study}"] canvas`;
       const copy = document.createElement("canvas");
       const ctx = copy.getContext("2d");
       let drawn = null;
@@ -69,17 +69,13 @@ try {
       });
     }, { theme, study });
     await page.goto(url, { waitUntil: "networkidle" });
-    if (study === "hero") {
-      await page.waitForTimeout(66000);
-    } else {
-      const range = await chapterRange(page, tracks[study], study);
-      await scrollChapter(page, range, 0);
-      await settledScroll(page, study);
-      await drawWithScroll(page, range, study === "teacher" ? 2200 : 4200);
-      await settledScroll(page, study);
-      await page.waitForFunction((study) => document.querySelector(`[data-study="${study}"]`)?.dataset.inkEntrance === "settled", study);
-      await page.waitForTimeout(1200);
-    }
+    const range = await chapterRange(page, tracks[study], study);
+    await scrollChapter(page, range, 0);
+    await settledScroll(page, study);
+    await drawWithScroll(page, range, study === "teacher" ? 2200 : 4200);
+    await settledScroll(page, study);
+    await page.waitForFunction((study) => document.querySelector(`[data-study="${study}"]`)?.dataset.inkEntrance === "settled", study);
+    await page.waitForTimeout(1200);
     await page.close();
     await Promise.all(writes);
     if (errors.length) throw new Error(errors.join("\n"));

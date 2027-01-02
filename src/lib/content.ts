@@ -62,12 +62,6 @@ export const keepChapter = {
 } as const;
 
 export const inkArtwork = {
-  hero: {
-    label: "Living ink",
-    reshape: "Click or press Enter to reshape. Escape returns to the sphere.",
-    pause: "Press Space to pause animation.",
-    play: "Press Space to resume animation.",
-  },
   studies: [
     { id: "map", name: "Map", description: "A crescent of ink above a bent trunk. One long branch tapers to the right." },
     { id: "speak", name: "Speak", description: "A broad brushstroke, a pause, and a smaller answering gesture. The first voice remains its own." },
