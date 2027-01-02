@@ -1,6 +1,6 @@
 import { StartLearningLink } from "@/components/site/StartLearningLink";
-import { InkSphere } from "@/components/ink/InkSphere";
-import { hero, site } from "@/lib/content";
+import { HeroCard } from "@/components/site/HeroCard";
+import { hero } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -8,9 +8,10 @@ export function Hero() {
       <div className="hero-grid content-wrap">
         <div className="hero-copy">
           <h1 className="hero-title notebook-display">
-            {hero.title}
+            {hero.title.lead} <em>{hero.title.stress}</em>
+            {hero.title.end}
           </h1>
-          <p>{site.description}</p>
+          <p>{hero.body}</p>
           <div className="hero-actions">
             <div className="flex flex-wrap items-center gap-3 sm:gap-4">
               <StartLearningLink />
@@ -22,11 +23,7 @@ export function Hero() {
             <p className="hero-subline">{hero.subline}</p>
           </div>
         </div>
-        <figure className="hero-scene">
-          <div className="hero-subject">
-            <InkSphere />
-          </div>
-        </figure>
+        <HeroCard />
       </div>
     </section>
   );

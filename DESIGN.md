@@ -50,8 +50,11 @@ carbon paper (`#100f0f`), pale ink (`#cecdc3`), and the lighter verdigris
   and 2rem from 640px up. The header holds the wordmark and appearance control.
   On hover or keyboard focus, the name changes to its pronunciation while
   the ink dot stays in place.
-- Pair the opening invitation with the living ink sphere. Each chapter that
-  follows has one heading, one short paragraph, and one ink study. The studies
+- Pair the opening invitation with an example card, drawn as a learner's card
+  looks in the app: a builder's serif question, their words on a ruled line
+  with the tutor's pencil mark, and the tutor's next question in cobalt. It is
+  an illustration with no controls on it. Each chapter that follows has one
+  heading, one short paragraph, and one ink study. The studies
   illustrate the ideas. Claims about a learner belong to their work in the app.
 - On desktop, align chapter artwork to the right edge of the column. On phones,
   center it below the words. Each phone chapter fills at least 65% of the screen
@@ -63,7 +66,7 @@ carbon paper (`#100f0f`), pale ink (`#cecdc3`), and the lighter verdigris
 
 ## Actions and motion
 
-The opening and closing **Start learning** links use a flat verdigris fill
+The opening and closing **Start with your question** links use a flat verdigris fill
 36px high inside a 44px touch target. The outward arrow sits beside the label.
 Set “No account needed to start” in 13px graphite beneath the action.
 
